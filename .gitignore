@@ -1,0 +1,30 @@
+# Credentials and tokens â€” NEVER commit
+config/google-ads.yaml
+config.json
+credentials/
+*.pickle
+*.json
+!config.json.example
+!config/google-ads.yaml.example
+
+# Generated output
+output/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local data
+*.db
+*.csv
+*.log
+
+# Source code — not published
+*.py
+ads/
+audit/
+optimize/
+schedule/
+utils/
+
+*.txt

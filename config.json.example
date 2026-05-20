@@ -1,0 +1,20 @@
+{
+  "channels": {
+    "your_channel": {
+      "name": "your_channel",
+      "channel_id": "UC_YOUR_CHANNEL_ID",
+      "client_secret": "path/to/client_secret.json",
+      "token_file": "path/to/token.pickle",
+      "default_language": "en",
+      "default_category_id": "10",
+      "default_privacy": "public",
+      "default_tags": ["your", "tags", "here"],
+      "description_hashtags": "#YourHashtags"
+    }
+  },
+  "google_sheet": {
+    "spreadsheet_id": "YOUR_GOOGLE_SPREADSHEET_ID",
+    "sheet_name": "Upload Queue"
+  },
+  "output_dir": "./output"
+}
